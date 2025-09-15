@@ -1,0 +1,185 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 192px;
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header ul {
+    display: flex;
+    gap: 16px;
+    list-style-type: none;
+}
+
+.header a {
+    font-size: 18px;
+    font-weight: 100;
+    text-decoration: none;
+    color: #E5E7EB;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    background-color: #1F2937;
+    padding: 128px 192px;
+}
+
+#hero-img {
+    width: 500px;
+}
+
+.hero-title {
+    margin: 0;
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.hero-subtext {
+    font-size: 18px;
+    color: #E5E7EB
+}
+
+#sign-up {
+    background-color: #3882F6;
+    color: white;
+    padding: 8px 24px;
+    border: none;
+    border-radius: 8px;
+}
+
+#sign-up:hover {
+    background-color: #2563EB;
+    cursor: pointer;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 128px;
+}
+
+.container {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item p {
+    width: 200px;
+    text-align: center;
+}
+
+.info-header {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+.item img {
+    width: 250px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+.quote {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 128px 272px;
+    background-color: #E5E7EB;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+}
+
+.quote-attribution {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.quote::before,
+.quote::after {
+    position: absolute;
+    font-size: 56px;
+    color: #1F2937;
+}
+
+.quote::before {
+    content: "“";
+    top: 136px;
+    left: 216px;
+}
+
+.quote::after {
+    content: "”";
+    bottom: 136px;
+    right: 216px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    padding: 128px 200px;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 64px;
+    padding: 48px 152px;
+    border-radius: 8px;
+    background-color: #3882F6;
+    color: white;
+}
+
+.call-to-action-title {
+    margin: 0;
+}
+
+.call-to-action-subtext {
+    font-weight: 100;
+}
+
+.call-to-action-text {
+    display: flex;
+    flex-direction: column;
+}
+
+#cta-sign-up {
+    border: white solid 2px;
+    border-radius: 8px;
+    background-color: #3882F6;
+    color: white;
+    padding: 16px;
+}
